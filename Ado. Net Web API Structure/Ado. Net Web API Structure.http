@@ -1,0 +1,6 @@
+@Ado._Net_Web_API_Structure_HostAddress = http://localhost:5091
+
+GET {{Ado._Net_Web_API_Structure_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
